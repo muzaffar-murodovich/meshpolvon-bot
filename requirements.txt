@@ -1,0 +1,6 @@
+aiogram==3.13.1
+asyncpg==0.29.0
+yt-dlp==2024.12.13
+instaloader==4.13.1
+pdf2docx==0.5.8
+python-dotenv==1.0.1

@@ -1,0 +1,17 @@
+[Unit]
+Description=Telegram Converter & Downloader Bot
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=deploy
+WorkingDirectory=/home/deploy/tgbot
+EnvironmentFile=/home/deploy/tgbot/.env
+ExecStart=/home/deploy/tgbot/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
